@@ -1,6 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
-import { connectDb } from "./database/db.js";
+import { connectDb } from "./DataBase/db.js";
 import Stripe from "stripe";
 import cors from "cors";
 
